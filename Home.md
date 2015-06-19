@@ -1,5 +1,5 @@
 Welcome to the bom_server wiki!
 
-## Application Architecture
+## Application Design
 
-- [AppArch](AppArch)
+- [Application Design](ApplicationDesign)
